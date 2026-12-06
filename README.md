@@ -1,16 +1,28 @@
-## Hi there 👋
+Olá! Eu sou 2pxrio! 🖤
 
-<!--
-**2pxrio/2pxrio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu cantinho no GitHub!
 
-Here are some ideas to get you started:
+Sou uma pessoa interessada em tecnologia, criatividade e desenvolvimento de projetos. Este perfil reúne minhas experiências, experimentos e trabalhos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+◈ Sobre mim
+
+- 🖥️ Interessado em desenvolvimento e tecnologia.
+- 🐾 Furry e entusiasta da comunidade.
+- ⚙️ Sempre explorando novas ideias.
+- 🖤 Identidade visual inspirada no meu Protogen preto e branco.
+
+◈ Meus projetos
+
+Aqui você encontrará meus projetos, experimentos e criações.
+
+Em breve, novos projetos serão apresentados aqui!
+
+◈ Tecnologias
+
+Esta seção será atualizada conforme minhas ferramentas e conhecimentos.
+
+---
+
+Obrigado por visitar meu perfil! ♡
