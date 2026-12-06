@@ -1,28 +1,36 @@
-Olá! Eu sou 2pxrio! 🖤
+2pxrio 🖤
 
-Bem-vindo ao meu cantinho no GitHub!
-
-Sou uma pessoa interessada em tecnologia, criatividade e desenvolvimento de projetos. Este perfil reúne minhas experiências, experimentos e trabalhos.
-
----
+<p align="center">
+  <img src="./assets/protogen.png" width="180" alt="Meu Protogen"/>
+</p><h2 align="center">Olá! Bem-vindo ao meu GitHub!</h2><p align="center">
+  Tecnologia, criatividade e projetos.
+</p>---
 
 ◈ Sobre mim
 
-- 🖥️ Interessado em desenvolvimento e tecnologia.
-- 🐾 Furry e entusiasta da comunidade.
-- ⚙️ Sempre explorando novas ideias.
-- 🖤 Identidade visual inspirada no meu Protogen preto e branco.
+Olá! Sou 2pxrio.
 
-◈ Meus projetos
+Este é meu espaço para compartilhar projetos, experimentos e ideias relacionadas à tecnologia e programação.
 
-Aqui você encontrará meus projetos, experimentos e criações.
+- 🖥️ Interesse em desenvolvimento.
+- 🐾 Parte da comunidade furry.
+- ⚙️ Sempre explorando novas possibilidades.
+- 🖤 Identidade visual monocromática.
 
-Em breve, novos projetos serão apresentados aqui!
+◈ Projetos
 
-◈ Tecnologias
+Aqui você encontrará meus projetos e criações.
 
-Esta seção será atualizada conforme minhas ferramentas e conhecimentos.
+Novidades em breve!
+
+◈ Tecnologias e ferramentas
+
+Em constante aprendizado.
 
 ---
 
-Obrigado por visitar meu perfil! ♡
+<p align="center">
+  <b>Obrigado por visitar meu perfil!</b>
+  <br/>
+  <i>Keep creating. Keep exploring.</i>
+</p>
