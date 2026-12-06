@@ -36,3 +36,19 @@
   <br/>
   <sub>Keep creating. Keep exploring. ♡</sub>
 </p>
+
+<h2 align="center">◈ REDES SOCIAIS & CONTATO</h2><p align="center">
+  <a href="https://github.com/2pxrio">
+    <img src="https://img.shields.io/badge/GitHub-2pxrio-111111?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/2pxrio?jplx=MTdza2NwaHF0ZGZlcA==">
+    <img src="https://img.shields.io/badge/Instagram-2pxrio-111111?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://x.com/2pxrio">
+    <img src="https://img.shields.io/badge/X-2pxrio-111111?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Discord-2pxrio-111111?style=for-the-badge&logo=discord&logoColor=white"/>
+</p><p align="center">
+  <sub>Obrigado por visitar meu perfil! ♡</sub>
+</p>
