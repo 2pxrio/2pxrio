@@ -1,2 +1,62 @@
-# Olá!, sou o Rio .ᐟ ### Desenvolvedor Full Stack Meu nome de verdade é Bryan Henrique, tenho 15 anos, sou um garoto que ama tecnologia e a comunidade furry. ## Entre em contato comigo <p><a href="https://x.com/2pxrio" target="_blank"><img src="https://img.shields.io/badge/X-%23000000.svg?&style=flat-square&logo=x&logoColor=white" alt="X"></a> <a href="https://www.instagram.com/2pxrio?jplx=MTdza2NwaHF0ZGZlcA==" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a> </p> ## Habilidades <p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>  </p> ## Estatísticas do GitHub <img src="https://github-readme-stats.vercel.app/api?username=2pxrio&show_icons=true&count_private=true&theme=dark" alt="Estatísticas do GitHub" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2pxrio&layout=compact&theme=dark" alt="Idiomas mais usados" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=2pxrio&theme=dark" alt="Sequência do GitHub" /> ## Troféus do GitHub <img src="https://github-profile-trophy.vercel.app/?username=2pxrio" alt="trophy" /> ## Gráfico de Atividade do GitHub <img src="https://github-readme-activity-graph.vercel.app/graph?username=2pxrio&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
+<!-- BANNER --><p align="center">
+  <img src="./assets/banner.png" width="100%" alt="Banner de 2pxrio"/>
+</p><h1 align="center">2pxrio</h1><p align="center">
+  <b>Desenvolvimento • Tecnologia • Criatividade</b>
+</p><p align="center">
+  <a href="https://github.com/2pxrio">
+    <img src="https://img.shields.io/badge/GitHub-2pxrio-111111?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+</p>---
 
+◈ Sobre mim
+
+<p align="center">
+  <img src="./assets/protogen.png" width="155" alt="Meu Protogen"/>
+</p>Olá! Sou 2pxrio.
+
+Este é meu espaço pessoal para compartilhar projetos, experimentos e ideias.
+
+- 🖥️ Interesse em tecnologia e programação.
+- 🐾 Integrante da comunidade furry.
+- ⚙️ Sempre explorando novas possibilidades.
+- 🖤 Entusiasta de design minimalista.
+
+---
+
+◈ Tecnologias
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-111111?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white"/>
+</p>---
+
+◈ Projetos
+
+Aqui você encontrará meus projetos, experiências e criações.
+
+Novos projetos serão adicionados em breve.
+
+---
+
+◈ Estatísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=2pxrio&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" width="100%"/>
+</p><p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2pxrio&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC"/>
+</p>---
+
+◈ Contato
+
+<p align="center">
+  <a href="https://github.com/2pxrio">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="SEU_LINK_DO_DISCORD">
+    <img src="https://img.shields.io/badge/Discord-111111?style=flat-square&logo=discord&logoColor=white"/>
+  </a>
+</p><p align="center">
+  <sub>Obrigado por visitar meu perfil. ♡</sub>
+</p>
