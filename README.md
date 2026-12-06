@@ -4,7 +4,7 @@
   <img src="./assets/protogen.png" width="180" alt="Meu Protogen"/>
 </p><h2 align="center">Olá! Bem-vindo ao meu GitHub!</h2><p align="center">
   Tecnologia, criatividade e projetos.
-</p> ---
+</p>
 
 ◈ Sobre mim
 
